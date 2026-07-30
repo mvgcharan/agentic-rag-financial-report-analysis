@@ -67,36 +67,26 @@ Financial Agentic AI combines **CrewAI**, **LangChain**, **ChromaDB**, **Ollama*
 # 🏗 Architecture
 
 ```text
-                    Annual Reports (PDFs)
-                              │
-                              ▼
-                      PDF Document Loader
-                              │
-                              ▼
-                    Recursive Text Chunking
-                              │
-                              ▼
-                   Sentence Transformer Embeddings
-                              │
-                              ▼
-                     Chroma Vector Database
-                              │
-                              ▼
-                    Semantic Similarity Search
-                              │
-                              ▼
-                 Financial Report Search Tool
-                              │
-                              ▼
-                     CrewAI Financial Agent
-                              │
-                              ▼
-                  Ollama (Llama 3.2 Local LLM)
-                              │
-                              ▼
-       Professional Financial Answer with Source Citations
+                    User
+                      │
+                      ▼
+              Streamlit Interface
+                      │
+                      ▼
+               CrewAI Financial Agent
+                      │
+                      ▼
+         Financial Report Search Tool
+                      │
+                      ▼
+            ChromaDB Vector Search
+                      │
+                      ▼
+        Sentence Transformer Embeddings
+                      │
+                      ▼
+            Company Annual Reports
 ```
-
 ---
 
 # 📂 Project Structure
