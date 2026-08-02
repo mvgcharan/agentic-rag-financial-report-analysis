@@ -2,7 +2,7 @@
 
 An **Agentic Retrieval-Augmented Generation (RAG)** application that enables users to analyze multiple company annual reports using natural language.
 
-Financial Agentic AI combines **CrewAI**, **LangChain**, **ChromaDB**, **Ollama**, and **Streamlit** to retrieve relevant financial information and generate evidence-based responses with page-level citations.
+Financial Agentic AI combines **CrewAI, LangChain, ChromaDB, Ollama, and Streamlit** to retrieve relevant financial information and generate evidence-based responses with page-level citations.
 
 ---
 
@@ -16,7 +16,7 @@ Financial Agentic AI combines **CrewAI**, **LangChain**, **ChromaDB**, **Ollama*
 
 ## CEO Query
 
-![CEO Query](assets/ceo-query.png)
+![CEO Query](assets/ceo_query.png)
 
 ---
 
@@ -28,16 +28,16 @@ Financial Agentic AI combines **CrewAI**, **LangChain**, **ChromaDB**, **Ollama*
 
 # ✨ Features
 
-- 📄 Multi-company annual report analysis
+- 📄 Analyze multiple company annual reports
 - 🤖 Agentic AI workflow using CrewAI
 - 🔍 Retrieval-Augmented Generation (RAG)
-- 🧠 Local LLM inference using Ollama (Llama 3.2)
-- 📚 Semantic search with ChromaDB
-- 📊 Financial report comparison across companies
+- 🧠 Local LLM inference with Ollama (Llama 3.2)
+- 📚 Semantic search using ChromaDB
+- 📊 Multi-company financial comparison
 - 📑 Automatic page-level source citations
-- 💬 Interactive Streamlit chat interface
-- ⚡ Modular Python architecture
-- 🔒 Completely local execution (No OpenAI API required)
+- 💬 Interactive Streamlit web interface
+- ⚡ Modular and scalable project architecture
+- 🔒 Fully local execution (No OpenAI API required)
 
 ---
 
@@ -87,6 +87,7 @@ Financial Agentic AI combines **CrewAI**, **LangChain**, **ChromaDB**, **Ollama*
                       ▼
             Company Annual Reports
 ```
+
 ---
 
 # 📂 Project Structure
@@ -94,29 +95,24 @@ Financial Agentic AI combines **CrewAI**, **LangChain**, **ChromaDB**, **Ollama*
 ```text
 Financial-Agentic-AI
 │
-├── agents
+├── agents/
 │   └── agent.py
 │
-├── assets
+├── assets/
 │   ├── home.png
-│   ├── ceo-query.png
+│   ├── ceo_query.png
 │   └── comparison.png
 │
-├── documents
-│   ├── HCLtech_2025.pdf
-│   ├── infosys_2025.pdf
-│   ├── infosys_2026.pdf
-│   ├── TCS_2025.pdf
-│   └── wipro_2025.pdf
+├── documents/
 │
-├── rag
+├── rag/
 │   ├── embedding.py
 │   ├── pdf_loader.py
 │   ├── rag_engine.py
 │   ├── retriever.py
 │   └── vector_store.py
 │
-├── tools
+├── tools/
 │   └── tools.py
 │
 ├── LICENSE
@@ -132,41 +128,34 @@ Financial-Agentic-AI
 
 # 🚀 Installation
 
-## Clone the Repository
+## Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/financial-agentic-ai.git
-```
-
-Move into the project directory
-
-```bash
+git clone https://github.com/mvgcharan/financial-agentic-ai.git
 cd financial-agentic-ai
 ```
 
 ---
 
-## Create a Virtual Environment
-
-```bash
-python -m venv venv
-```
+## Create a virtual environment
 
 ### macOS / Linux
 
 ```bash
+python -m venv venv
 source venv/bin/activate
 ```
 
 ### Windows
 
 ```bash
+python -m venv venv
 venv\Scripts\activate
 ```
 
 ---
 
-## Install Dependencies
+## Install dependencies
 
 ```bash
 pip install -r requirements.txt
@@ -180,7 +169,7 @@ Download Ollama:
 
 https://ollama.com
 
-Pull the Llama model
+Pull the required model:
 
 ```bash
 ollama pull llama3.2
@@ -188,7 +177,30 @@ ollama pull llama3.2
 
 ---
 
-## Run the Application
+## Add Financial Reports
+
+Create a folder named:
+
+```text
+documents/
+```
+
+Place your company annual reports inside it.
+
+Example:
+
+```text
+documents/
+├── infosys_2026.pdf
+├── infosys_2025.pdf
+├── TCS_2025.pdf
+├── HCLtech_2025.pdf
+└── wipro_2025.pdf
+```
+
+---
+
+## Run the application
 
 ```bash
 streamlit run streamlit_app.py
@@ -199,7 +211,6 @@ streamlit run streamlit_app.py
 # 💡 Example Questions
 
 - Who is the CEO of Infosys?
-- Who is the CEO of HCLTech?
 - Compare Infosys and Wipro revenue growth.
 - Compare TCS and HCLTech AI strategy.
 - Which company invested the most in AI?
@@ -240,17 +251,11 @@ streamlit run streamlit_app.py
 
 # 📄 License
 
-This project is licensed under the MIT License.
+This project is licensed under the **MIT License**.
 
 ---
 
 # 👨‍💻 Author
 
 **Charan M**
-
-Electronics & Communication Engineering Graduate
-
 Aspiring Data & AI Engineer
-
-Bengaluru, India
-
